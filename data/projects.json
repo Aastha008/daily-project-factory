@@ -739,6 +739,16 @@
       "github_url": "https://github.com/Aastha008/support-ticket-classifier",
       "status": "published",
       "description": "Support Ticket Classifier is a machine learning microservice that automatically categorizes incoming customer support requests and predicts urgency levels based on ticket text and metadata. It includes reproducible Scikit-Learn training pipelines, joblib artifact versioning, and a lightweight FastAPI service for real-time routing."
+    },
+    {
+      "date": "2026-11-22",
+      "day": "Sunday",
+      "category": "Full Stack",
+      "project_name": "Mock API Server",
+      "repository": "mock-api-server",
+      "github_url": "https://github.com/Aastha008/mock-api-server",
+      "status": "published",
+      "description": "A self-hosted application that enables software teams to create mock HTTP endpoints, stub responses, and simulate network delays without writing backend code. It provides a web dashboard for inspecting incoming requests, validating headers, and managing route rules during frontend development and integration testing."
     }
   ]
 }
