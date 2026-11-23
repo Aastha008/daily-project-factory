@@ -749,6 +749,16 @@
       "github_url": "https://github.com/Aastha008/mock-api-server",
       "status": "published",
       "description": "A self-hosted application that enables software teams to create mock HTTP endpoints, stub responses, and simulate network delays without writing backend code. It provides a web dashboard for inspecting incoming requests, validating headers, and managing route rules during frontend development and integration testing."
+    },
+    {
+      "date": "2026-11-23",
+      "day": "Monday",
+      "category": "Python",
+      "project_name": "Config Drift Detector",
+      "repository": "config-drift-detector",
+      "github_url": "https://github.com/Aastha008/config-drift-detector",
+      "status": "published",
+      "description": "Config Drift Detector is a developer CLI utility and audit tool that analyzes application configuration files (.env, YAML, JSON, TOML) against defined Pydantic schemas or baseline environment templates. It identifies missing keys, type mismatches, unauthorized default overrides, and hardcoded secrets before code reaches production."
     }
   ]
 }
