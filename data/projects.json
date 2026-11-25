@@ -759,6 +759,16 @@
       "github_url": "https://github.com/Aastha008/config-drift-detector",
       "status": "published",
       "description": "Config Drift Detector is a developer CLI utility and audit tool that analyzes application configuration files (.env, YAML, JSON, TOML) against defined Pydantic schemas or baseline environment templates. It identifies missing keys, type mismatches, unauthorized default overrides, and hardcoded secrets before code reaches production."
+    },
+    {
+      "date": "2026-11-25",
+      "day": "Wednesday",
+      "category": "Web Development",
+      "project_name": "Personal Feature Flag Manager",
+      "repository": "personal-feature-flag-manager",
+      "github_url": "https://github.com/Aastha008/personal-feature-flag-manager",
+      "status": "published",
+      "description": "A self-hosted application and API service for managing software feature toggles, environment rollouts, and user targeting rules. It features an interactive administration dashboard built with React and TailwindCSS alongside a fast flag evaluation service powered by FastAPI and SQLite."
     }
   ]
 }
