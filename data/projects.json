@@ -769,6 +769,16 @@
       "github_url": "https://github.com/Aastha008/personal-feature-flag-manager",
       "status": "published",
       "description": "A self-hosted application and API service for managing software feature toggles, environment rollouts, and user targeting rules. It features an interactive administration dashboard built with React and TailwindCSS alongside a fast flag evaluation service powered by FastAPI and SQLite."
+    },
+    {
+      "date": "2026-11-27",
+      "day": "Friday",
+      "category": "Machine Learning",
+      "project_name": "Email Priority Sorter",
+      "repository": "email-priority-sorter",
+      "github_url": "https://github.com/Aastha008/email-priority-sorter",
+      "status": "published",
+      "description": "A focused microservice that classifies incoming emails into priority buckets based on sender history, subject urgency, and content sentiment. It uses a persistent Scikit-Learn model to help users declutter their inboxes by automatically tagging messages that require immediate attention."
     }
   ]
 }
