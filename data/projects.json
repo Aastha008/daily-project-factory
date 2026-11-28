@@ -779,6 +779,16 @@
       "github_url": "https://github.com/Aastha008/email-priority-sorter",
       "status": "published",
       "description": "A focused microservice that classifies incoming emails into priority buckets based on sender history, subject urgency, and content sentiment. It uses a persistent Scikit-Learn model to help users declutter their inboxes by automatically tagging messages that require immediate attention."
+    },
+    {
+      "date": "2026-11-28",
+      "day": "Saturday",
+      "category": "Automation",
+      "project_name": "Price Change Notifier",
+      "repository": "price-change-notifier",
+      "github_url": "https://github.com/Aastha008/price-change-notifier",
+      "status": "published",
+      "description": "A scheduled monitoring utility that scrapes e-commerce product pages to track price fluctuations over time. It maintains a persistent database of historical pricing and sends automated alerts via email or webhook when prices drop below a user-defined threshold."
     }
   ]
 }
