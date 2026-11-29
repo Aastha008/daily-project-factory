@@ -789,6 +789,16 @@
       "github_url": "https://github.com/Aastha008/price-change-notifier",
       "status": "published",
       "description": "A scheduled monitoring utility that scrapes e-commerce product pages to track price fluctuations over time. It maintains a persistent database of historical pricing and sends automated alerts via email or webhook when prices drop below a user-defined threshold."
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sunday",
+      "category": "Full Stack",
+      "project_name": "Cron Job Monitor",
+      "repository": "cron-job-monitor",
+      "github_url": "https://github.com/Aastha008/cron-job-monitor",
+      "status": "published",
+      "description": "Cron Job Monitor is a self-hosted web application for monitoring scheduled background tasks and automated scripts. It listens for HTTP ping heartbeats, detects silent job failures or missed execution windows, and displays real-time operational status across server fleets."
     }
   ]
 }
