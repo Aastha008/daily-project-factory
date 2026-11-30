@@ -799,6 +799,16 @@
       "github_url": "https://github.com/Aastha008/cron-job-monitor",
       "status": "published",
       "description": "Cron Job Monitor is a self-hosted web application for monitoring scheduled background tasks and automated scripts. It listens for HTTP ping heartbeats, detects silent job failures or missed execution windows, and displays real-time operational status across server fleets."
+    },
+    {
+      "date": "2026-11-30",
+      "day": "Monday",
+      "category": "Python",
+      "project_name": "Log Anonymizer",
+      "repository": "log-anonymizer",
+      "github_url": "https://github.com/Aastha008/log-anonymizer",
+      "status": "published",
+      "description": "A high-performance CLI utility and lightweight REST service for detecting, masking, and redacting personally identifiable information (PII) and secret credentials from raw log files. It ensures developer logs can be safely shared with external vendor support, telemetry systems, or data lakes without exposing sensitive user data."
     }
   ]
 }
