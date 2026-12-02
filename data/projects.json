@@ -809,6 +809,16 @@
       "github_url": "https://github.com/Aastha008/log-anonymizer",
       "status": "published",
       "description": "A high-performance CLI utility and lightweight REST service for detecting, masking, and redacting personally identifiable information (PII) and secret credentials from raw log files. It ensures developer logs can be safely shared with external vendor support, telemetry systems, or data lakes without exposing sensitive user data."
+    },
+    {
+      "date": "2026-12-02",
+      "day": "Wednesday",
+      "category": "Web Development",
+      "project_name": "Simple Webhook Delivery Tracker",
+      "repository": "simple-webhook-delivery-tracker",
+      "github_url": "https://github.com/Aastha008/simple-webhook-delivery-tracker",
+      "status": "published",
+      "description": "A web application and API service for capturing, inspecting, and replaying incoming and outgoing webhook events. It acts as an operational dashboard that logs payload bodies, HTTP headers, signature verification results, and response latencies to simplify debugging third-party integrations."
     }
   ]
 }
