@@ -819,6 +819,16 @@
       "github_url": "https://github.com/Aastha008/simple-webhook-delivery-tracker",
       "status": "published",
       "description": "A web application and API service for capturing, inspecting, and replaying incoming and outgoing webhook events. It acts as an operational dashboard that logs payload bodies, HTTP headers, signature verification results, and response latencies to simplify debugging third-party integrations."
+    },
+    {
+      "date": "2026-12-03",
+      "day": "Thursday",
+      "category": "Data Analytics",
+      "project_name": "File Organizer",
+      "repository": "file-organizer",
+      "github_url": "https://github.com/Aastha008/file-organizer",
+      "status": "published",
+      "description": "A lightweight web application that performs automated exploratory data analysis on uploaded CSV files. It generates comprehensive statistical summaries, identifies data quality issues, and produces interactive visualizations to help users understand their datasets instantly."
     }
   ]
 }
