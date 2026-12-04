@@ -829,6 +829,16 @@
       "github_url": "https://github.com/Aastha008/file-organizer",
       "status": "published",
       "description": "A lightweight web application that performs automated exploratory data analysis on uploaded CSV files. It generates comprehensive statistical summaries, identifies data quality issues, and produces interactive visualizations to help users understand their datasets instantly."
+    },
+    {
+      "date": "2026-12-04",
+      "day": "Friday",
+      "category": "Machine Learning",
+      "project_name": "Daily Customer Churn Predictor",
+      "repository": "daily-customer-churn-predictor",
+      "github_url": "https://github.com/Aastha008/daily-customer-churn-predictor",
+      "status": "published",
+      "description": "A reproducible machine learning microservice that predicts customer churn risk from user activity telemetry, subscription metrics, and account interaction history. It provides real-time scoring REST endpoints, batch inference utilities, and actionable feature importance explanations to help teams proactively prevent customer drop-off."
     }
   ]
 }
