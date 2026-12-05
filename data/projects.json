@@ -839,6 +839,16 @@
       "github_url": "https://github.com/Aastha008/daily-customer-churn-predictor",
       "status": "published",
       "description": "A reproducible machine learning microservice that predicts customer churn risk from user activity telemetry, subscription metrics, and account interaction history. It provides real-time scoring REST endpoints, batch inference utilities, and actionable feature importance explanations to help teams proactively prevent customer drop-off."
+    },
+    {
+      "date": "2026-12-05",
+      "day": "Saturday",
+      "category": "Automation",
+      "project_name": "Simple Broken Link Checker",
+      "repository": "simple-broken-link-checker",
+      "github_url": "https://github.com/Aastha008/simple-broken-link-checker",
+      "status": "published",
+      "description": "A lightweight CLI tool and background crawler that recursively scans websites for dead links, missing media assets, and broken redirect chains. It generates structured site health reports, tracks endpoint latency, and dispatches automated notifications when unreachable resources are detected."
     }
   ]
 }
