@@ -859,6 +859,16 @@
       "github_url": "https://github.com/Aastha008/simple-incident-postmortem-tracker",
       "status": "published",
       "description": "A web application for documenting, organizing, and tracking action items from engineering post-incident reviews. It provides structured templates for timeline construction, root cause analysis, and remediation item ownership to ensure operational lessons learned translate into completed fixes."
+    },
+    {
+      "date": "2026-12-07",
+      "day": "Monday",
+      "category": "Python",
+      "project_name": "Database Backup Manager",
+      "repository": "database-backup-manager",
+      "github_url": "https://github.com/Aastha008/database-backup-manager",
+      "status": "published",
+      "description": "A lightweight CLI tool and background daemon that automates scheduled database backups, compression, and client-side encryption. It manages backup retention policies and provides one-command restore capabilities across local and remote storage targets."
     }
   ]
 }
