@@ -869,6 +869,16 @@
       "github_url": "https://github.com/Aastha008/database-backup-manager",
       "status": "published",
       "description": "A lightweight CLI tool and background daemon that automates scheduled database backups, compression, and client-side encryption. It manages backup retention policies and provides one-command restore capabilities across local and remote storage targets."
+    },
+    {
+      "date": "2026-12-08",
+      "day": "Tuesday",
+      "category": "AI",
+      "project_name": "Support Ticket Assistant",
+      "repository": "support-ticket-assistant",
+      "github_url": "https://github.com/Aastha008/support-ticket-assistant",
+      "status": "published",
+      "description": "A RAG-powered microservice that ingests incoming customer support tickets, searches internal technical documentation, and drafts context-aware responses for support engineers. It automates ticket categorization, identifies related past incidents, and enforces strict schema validation on generated drafts."
     }
   ]
 }
