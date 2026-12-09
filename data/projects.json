@@ -879,6 +879,16 @@
       "github_url": "https://github.com/Aastha008/support-ticket-assistant",
       "status": "published",
       "description": "A RAG-powered microservice that ingests incoming customer support tickets, searches internal technical documentation, and drafts context-aware responses for support engineers. It automates ticket categorization, identifies related past incidents, and enforces strict schema validation on generated drafts."
+    },
+    {
+      "date": "2026-12-09",
+      "day": "Wednesday",
+      "category": "Web Development",
+      "project_name": "Quick Feature Flag Manager",
+      "repository": "quick-feature-flag-manager",
+      "github_url": "https://github.com/Aastha008/quick-feature-flag-manager",
+      "status": "published",
+      "description": "A web application and lightweight API service for managing, targeting, and auditing feature toggles across deployment environments. It enables engineering teams to dynamically control application behavior, execute progressive rollouts, and instantly toggle feature switches without redeploying code."
     }
   ]
 }
