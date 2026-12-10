@@ -889,6 +889,16 @@
       "github_url": "https://github.com/Aastha008/quick-feature-flag-manager",
       "status": "published",
       "description": "A web application and lightweight API service for managing, targeting, and auditing feature toggles across deployment environments. It enables engineering teams to dynamically control application behavior, execute progressive rollouts, and instantly toggle feature switches without redeploying code."
+    },
+    {
+      "date": "2026-12-10",
+      "day": "Thursday",
+      "category": "Data Analytics",
+      "project_name": "Cohort Analysis Tool",
+      "repository": "cohort-analysis-tool",
+      "github_url": "https://github.com/Aastha008/cohort-analysis-tool",
+      "status": "published",
+      "description": "Cohort Analysis Tool is a self-hosted data analytics application for computing and visualizing customer retention, revenue metrics, and user lifecycle trends. It ingests raw event or transaction logs, executes high-performance analytical queries via DuckDB, and renders interactive retention heatmaps and metrics dashboards."
     }
   ]
 }
