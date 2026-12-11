@@ -899,6 +899,16 @@
       "github_url": "https://github.com/Aastha008/cohort-analysis-tool",
       "status": "published",
       "description": "Cohort Analysis Tool is a self-hosted data analytics application for computing and visualizing customer retention, revenue metrics, and user lifecycle trends. It ingests raw event or transaction logs, executes high-performance analytical queries via DuckDB, and renders interactive retention heatmaps and metrics dashboards."
+    },
+    {
+      "date": "2026-12-11",
+      "day": "Friday",
+      "category": "Machine Learning",
+      "project_name": "Transaction Anomaly Detector",
+      "repository": "transaction-anomaly-detector",
+      "github_url": "https://github.com/Aastha008/transaction-anomaly-detector",
+      "status": "published",
+      "description": "Transaction Anomaly Detector is a production-grade machine learning service for real-time fraud and anomaly scoring on financial transaction streams. It uses unsupervised and supervised models to flag high-risk operations, track model drift, and provide interpretable risk explanations for auditors."
     }
   ]
 }
