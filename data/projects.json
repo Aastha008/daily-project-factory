@@ -909,6 +909,16 @@
       "github_url": "https://github.com/Aastha008/transaction-anomaly-detector",
       "status": "published",
       "description": "Transaction Anomaly Detector is a production-grade machine learning service for real-time fraud and anomaly scoring on financial transaction streams. It uses unsupervised and supervised models to flag high-risk operations, track model drift, and provide interpretable risk explanations for auditors."
+    },
+    {
+      "date": "2026-12-13",
+      "day": "Sunday",
+      "category": "Full Stack",
+      "project_name": "Simple Cron Job Monitor",
+      "repository": "simple-cron-job-monitor",
+      "github_url": "https://github.com/Aastha008/simple-cron-job-monitor",
+      "status": "published",
+      "description": "Cron Job Monitor is a full-stack web application and monitoring service for tracking scheduled background tasks and automated scripts. It receives HTTP heartbeat pings from cron jobs, logs execution durations and status payloads, and provides an interactive dashboard with real-time health statuses and alert management."
     }
   ]
 }
