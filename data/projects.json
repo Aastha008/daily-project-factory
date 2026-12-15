@@ -919,6 +919,16 @@
       "github_url": "https://github.com/Aastha008/simple-cron-job-monitor",
       "status": "published",
       "description": "Cron Job Monitor is a full-stack web application and monitoring service for tracking scheduled background tasks and automated scripts. It receives HTTP heartbeat pings from cron jobs, logs execution durations and status payloads, and provides an interactive dashboard with real-time health statuses and alert management."
+    },
+    {
+      "date": "2026-12-15",
+      "day": "Tuesday",
+      "category": "AI",
+      "project_name": "Pull Request Reviewer",
+      "repository": "pull-request-reviewer",
+      "github_url": "https://github.com/Aastha008/pull-request-reviewer",
+      "status": "published",
+      "description": "An automated code review microservice that analyzes Git diffs and pull requests against configurable safety rules, static analysis, and repository conventions. It leverages LLM agent chains to identify potential logic bugs, security risks, and missing edge cases while generating inline code suggestions."
     }
   ]
 }
