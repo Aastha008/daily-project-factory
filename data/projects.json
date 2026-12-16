@@ -929,6 +929,16 @@
       "github_url": "https://github.com/Aastha008/pull-request-reviewer",
       "status": "published",
       "description": "An automated code review microservice that analyzes Git diffs and pull requests against configurable safety rules, static analysis, and repository conventions. It leverages LLM agent chains to identify potential logic bugs, security risks, and missing edge cases while generating inline code suggestions."
+    },
+    {
+      "date": "2026-12-16",
+      "day": "Wednesday",
+      "category": "Web Development",
+      "project_name": "Simple Webhook Inspector",
+      "repository": "simple-webhook-inspector",
+      "github_url": "https://github.com/Aastha008/simple-webhook-inspector",
+      "status": "published",
+      "description": "A full-stack web application for capturing, inspecting, replaying, and monitoring incoming HTTP webhooks during API integrations. It provides a real-time event dashboard, payload diffing tools, and automated forwarding to local or remote endpoints."
     }
   ]
 }
