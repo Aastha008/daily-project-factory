@@ -939,6 +939,16 @@
       "github_url": "https://github.com/Aastha008/simple-webhook-inspector",
       "status": "published",
       "description": "A full-stack web application for capturing, inspecting, replaying, and monitoring incoming HTTP webhooks during API integrations. It provides a real-time event dashboard, payload diffing tools, and automated forwarding to local or remote endpoints."
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thursday",
+      "category": "Data Analytics",
+      "project_name": "Movie Finder",
+      "repository": "movie-finder",
+      "github_url": "https://github.com/Aastha008/movie-finder",
+      "status": "published",
+      "description": "Data Quality Profiler is an interactive web application and library for exploratory data analysis, schema validation, and automated dataset profiling. It ingests tabular files or database connections, detects structural and statistical anomalies, and renders visual quality reports alongside actionable data cleaning recommendations."
     }
   ]
 }
