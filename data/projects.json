@@ -949,6 +949,16 @@
       "github_url": "https://github.com/Aastha008/movie-finder",
       "status": "published",
       "description": "Data Quality Profiler is an interactive web application and library for exploratory data analysis, schema validation, and automated dataset profiling. It ingests tabular files or database connections, detects structural and statistical anomalies, and renders visual quality reports alongside actionable data cleaning recommendations."
+    },
+    {
+      "date": "2026-12-18",
+      "day": "Friday",
+      "category": "Machine Learning",
+      "project_name": "Personal Customer Churn Predictor",
+      "repository": "personal-customer-churn-predictor",
+      "github_url": "https://github.com/Aastha008/personal-customer-churn-predictor",
+      "status": "published",
+      "description": "Customer Churn Predictor is a production-ready machine learning service for identifying subscription accounts at risk of cancellation. It trains supervised classification models on historical product usage, support history, and billing metrics to generate real-time risk scores alongside interpretable feature importance explanations."
     }
   ]
 }
