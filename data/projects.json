@@ -959,6 +959,16 @@
       "github_url": "https://github.com/Aastha008/personal-customer-churn-predictor",
       "status": "published",
       "description": "Customer Churn Predictor is a production-ready machine learning service for identifying subscription accounts at risk of cancellation. It trains supervised classification models on historical product usage, support history, and billing metrics to generate real-time risk scores alongside interpretable feature importance explanations."
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Saturday",
+      "category": "Automation",
+      "project_name": "Minimal Web Change Monitor",
+      "repository": "minimal-web-change-monitor",
+      "github_url": "https://github.com/Aastha008/minimal-web-change-monitor",
+      "status": "published",
+      "description": "Web Change Monitor is a Python background daemon and CLI application for tracking content and DOM modifications across targeted web pages. It periodically scrapes specified URL elements, computes structural and text diffs, and alerts teams via webhooks when meaningful updates occur."
     }
   ]
 }
