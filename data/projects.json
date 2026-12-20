@@ -969,6 +969,16 @@
       "github_url": "https://github.com/Aastha008/minimal-web-change-monitor",
       "status": "published",
       "description": "Web Change Monitor is a Python background daemon and CLI application for tracking content and DOM modifications across targeted web pages. It periodically scrapes specified URL elements, computes structural and text diffs, and alerts teams via webhooks when meaningful updates occur."
+    },
+    {
+      "date": "2026-12-20",
+      "day": "Sunday",
+      "category": "Full Stack",
+      "project_name": "API Usage Monitor",
+      "repository": "api-usage-monitor",
+      "github_url": "https://github.com/Aastha008/api-usage-monitor",
+      "status": "published",
+      "description": "A self-hosted service that tracks, limits, and visualizes API consumption across multiple internal and third-party endpoints. It provides developers with real-time visibility into quota usage, latency trends, and cost accumulation per client or service."
     }
   ]
 }
