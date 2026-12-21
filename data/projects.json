@@ -979,6 +979,16 @@
       "github_url": "https://github.com/Aastha008/api-usage-monitor",
       "status": "published",
       "description": "A self-hosted service that tracks, limits, and visualizes API consumption across multiple internal and third-party endpoints. It provides developers with real-time visibility into quota usage, latency trends, and cost accumulation per client or service."
+    },
+    {
+      "date": "2026-12-21",
+      "day": "Monday",
+      "category": "Python",
+      "project_name": "Minimal API Mock Server",
+      "repository": "minimal-api-mock-server",
+      "github_url": "https://github.com/Aastha008/minimal-api-mock-server",
+      "status": "published",
+      "description": "A lightweight, configurable mock server application for simulating complex HTTP endpoints, custom response delays, and dynamic payload templates during frontend and integration testing."
     }
   ]
 }
