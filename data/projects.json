@@ -989,6 +989,16 @@
       "github_url": "https://github.com/Aastha008/minimal-api-mock-server",
       "status": "published",
       "description": "A lightweight, configurable mock server application for simulating complex HTTP endpoints, custom response delays, and dynamic payload templates during frontend and integration testing."
+    },
+    {
+      "date": "2026-12-22",
+      "day": "Tuesday",
+      "category": "AI",
+      "project_name": "Simple Meeting Action Taker",
+      "repository": "simple-meeting-action-taker",
+      "github_url": "https://github.com/Aastha008/simple-meeting-action-taker",
+      "status": "published",
+      "description": "A focused utility that processes raw meeting transcripts to extract structured action items, ownership assignments, and deadlines. It uses a RAG-based approach to cross-reference meeting context with existing project documentation to ensure tasks are correctly mapped to project goals."
     }
   ]
 }
