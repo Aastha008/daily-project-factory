@@ -999,6 +999,16 @@
       "github_url": "https://github.com/Aastha008/simple-meeting-action-taker",
       "status": "published",
       "description": "A focused utility that processes raw meeting transcripts to extract structured action items, ownership assignments, and deadlines. It uses a RAG-based approach to cross-reference meeting context with existing project documentation to ensure tasks are correctly mapped to project goals."
+    },
+    {
+      "date": "2026-12-23",
+      "day": "Wednesday",
+      "category": "Web Development",
+      "project_name": "Subscription Manager",
+      "repository": "subscription-manager",
+      "github_url": "https://github.com/Aastha008/subscription-manager",
+      "status": "published",
+      "description": "A centralized dashboard for tracking recurring digital subscriptions, managing renewal dates, and calculating monthly expenditure. It provides automated reminders and a clear visualization of spending trends to help users prevent unwanted charges."
     }
   ]
 }
