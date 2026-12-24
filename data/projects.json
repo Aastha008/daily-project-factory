@@ -1009,6 +1009,16 @@
       "github_url": "https://github.com/Aastha008/subscription-manager",
       "status": "published",
       "description": "A centralized dashboard for tracking recurring digital subscriptions, managing renewal dates, and calculating monthly expenditure. It provides automated reminders and a clear visualization of spending trends to help users prevent unwanted charges."
+    },
+    {
+      "date": "2026-12-24",
+      "day": "Thursday",
+      "category": "Data Analytics",
+      "project_name": "Cohort Retention Analyzer",
+      "repository": "cohort-retention-analyzer",
+      "github_url": "https://github.com/Aastha008/cohort-retention-analyzer",
+      "status": "published",
+      "description": "An exploratory data analysis tool for computing, visualizing, and tracking user cohort retention rates over time. It ingests raw event logs into DuckDB, computes customizable retention matrices with Pandas, and renders interactive heatmaps and decay curves via Streamlit and Plotly."
     }
   ]
 }
