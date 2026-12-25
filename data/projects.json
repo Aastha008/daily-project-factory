@@ -1019,6 +1019,16 @@
       "github_url": "https://github.com/Aastha008/cohort-retention-analyzer",
       "status": "published",
       "description": "An exploratory data analysis tool for computing, visualizing, and tracking user cohort retention rates over time. It ingests raw event logs into DuckDB, computes customizable retention matrices with Pandas, and renders interactive heatmaps and decay curves via Streamlit and Plotly."
+    },
+    {
+      "date": "2026-12-25",
+      "day": "Friday",
+      "category": "Machine Learning",
+      "project_name": "Customer Segmenter",
+      "repository": "customer-segmenter",
+      "github_url": "https://github.com/Aastha008/customer-segmenter",
+      "status": "published",
+      "description": "A machine learning microservice for automated customer behavioral clustering and persona profiling. It ingests raw order histories, computes RFM (Recency, Frequency, Monetary) metrics, trains unsupervised clustering models, and provides REST endpoints for real-time customer persona assignment."
     }
   ]
 }
