@@ -1039,6 +1039,16 @@
       "github_url": "https://github.com/Aastha008/status-page-collector",
       "status": "published",
       "description": "Status Page Collector is a background automation service and CLI tool that periodically monitors third-party vendor status pages and APIs for operational disruptions. It normalizes disparate incident reports into a unified data structure, displays live system health via a terminal UI, and dispatches alerts when upstream dependencies fail."
+    },
+    {
+      "date": "2026-12-27",
+      "day": "Sunday",
+      "category": "Full Stack",
+      "project_name": "Lite Feature Flag Manager",
+      "repository": "lite-feature-flag-manager",
+      "github_url": "https://github.com/Aastha008/lite-feature-flag-manager",
+      "status": "published",
+      "description": "Feature Flag Manager is a self-hosted control panel and evaluation API for toggling application functionality across environments without redeploying code. It enables software teams to manage runtime toggles, execute percentage-based canary rollouts, and audit flag evaluation histories through a responsive web interface."
     }
   ]
 }
