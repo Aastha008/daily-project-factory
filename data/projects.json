@@ -1049,6 +1049,16 @@
       "github_url": "https://github.com/Aastha008/lite-feature-flag-manager",
       "status": "published",
       "description": "Feature Flag Manager is a self-hosted control panel and evaluation API for toggling application functionality across environments without redeploying code. It enables software teams to manage runtime toggles, execute percentage-based canary rollouts, and audit flag evaluation histories through a responsive web interface."
+    },
+    {
+      "date": "2026-12-28",
+      "day": "Monday",
+      "category": "Python",
+      "project_name": "Simple Log Sanitizer",
+      "repository": "simple-log-sanitizer",
+      "github_url": "https://github.com/Aastha008/simple-log-sanitizer",
+      "status": "published",
+      "description": "Log Sanitizer is a fast command-line utility and Python library for detecting and redacting sensitive information from log files, JSON traces, and stdout streams. It identifies PII, API keys, database credentials, and custom secret patterns to ensure log exports remain compliant and secure before third-party ingestion."
     }
   ]
 }
