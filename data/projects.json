@@ -1059,6 +1059,16 @@
       "github_url": "https://github.com/Aastha008/simple-log-sanitizer",
       "status": "published",
       "description": "Log Sanitizer is a fast command-line utility and Python library for detecting and redacting sensitive information from log files, JSON traces, and stdout streams. It identifies PII, API keys, database credentials, and custom secret patterns to ensure log exports remain compliant and secure before third-party ingestion."
+    },
+    {
+      "date": "2026-12-29",
+      "day": "Tuesday",
+      "category": "AI",
+      "project_name": "Simple Support Ticket Router",
+      "repository": "simple-support-ticket-router",
+      "github_url": "https://github.com/Aastha008/simple-support-ticket-router",
+      "status": "published",
+      "description": "Support Ticket Router is an automated triage microservice that processes incoming customer support requests using LLM extraction and vector similarity search. It categorizes tickets, assigns urgency scores, retrieves relevant knowledge base articles, and dispatches tickets to the correct support queue."
     }
   ]
 }
