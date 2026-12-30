@@ -1069,6 +1069,16 @@
       "github_url": "https://github.com/Aastha008/simple-support-ticket-router",
       "status": "published",
       "description": "Support Ticket Router is an automated triage microservice that processes incoming customer support requests using LLM extraction and vector similarity search. It categorizes tickets, assigns urgency scores, retrieves relevant knowledge base articles, and dispatches tickets to the correct support queue."
+    },
+    {
+      "date": "2026-12-30",
+      "day": "Wednesday",
+      "category": "Web Development",
+      "project_name": "Localization Editor",
+      "repository": "localization-editor",
+      "github_url": "https://github.com/Aastha008/localization-editor",
+      "status": "published",
+      "description": "A web application and REST service for managing, auditing, and serving application localization files across multiple environments. It enables development teams to centralize i18n translation keys, inspect missing translations across locales, validate template placeholders, and expose optimized translation bundles."
     }
   ]
 }
