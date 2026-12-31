@@ -1079,6 +1079,16 @@
       "github_url": "https://github.com/Aastha008/localization-editor",
       "status": "published",
       "description": "A web application and REST service for managing, auditing, and serving application localization files across multiple environments. It enables development teams to centralize i18n translation keys, inspect missing translations across locales, validate template placeholders, and expose optimized translation bundles."
+    },
+    {
+      "date": "2026-12-31",
+      "day": "Thursday",
+      "category": "Data Analytics",
+      "project_name": "Simple Ab Test Analyzer",
+      "repository": "simple-ab-test-analyzer",
+      "github_url": "https://github.com/Aastha008/simple-ab-test-analyzer",
+      "status": "published",
+      "description": "AB Test Analyzer is an interactive statistical evaluation platform for processing split-test experiment logs. It validates sample distributions, computes hypothesis test metrics across conversion and continuous variables, and visualizes confidence intervals and metric uplift."
     }
   ]
 }
